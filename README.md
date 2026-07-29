@@ -1,1 +1,2 @@
-# MY-first-REPO
+# MY-first-REPOSITORY
+Author-Badal Saini
